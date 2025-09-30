@@ -150,4 +150,4 @@ O tráfego FTP será capturado e exibido por protocolo.
 
 ## 👨‍💻 Autores
 
-Projeto desenvolvido Rogeres Gabriel Paiva Matos - 2312130168  
+Projeto desenvolvido por Rogeres Gabriel Paiva Matos - 2312130168  
